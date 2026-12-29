@@ -1,12 +1,12 @@
 {
-  "name": "BabyFlow",
-  "short_name": "BabyFlow",
-  "description": "BabyFlow - cuidado y seguimiento diario del bebé.",
+  "name": "Don Biberon",
+  "short_name": "Don Biberon",
+  "description": "Don Biberon - en casa manda el bebé.",
   "start_url": "/NewAppLeo/",
   "scope": "/NewAppLeo/",
   "display": "standalone",
-  "background_color": "#f7f2e8",
-  "theme_color": "#315f52",
+  "background_color": "#fff8e8",
+  "theme_color": "#f4b63f",
   "icons": [
     {
       "src": "/NewAppLeo/icons/icon-192.png",
